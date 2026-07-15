@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Which Icon Are You? · Personality Quiz</title>
+  <meta name="description" content="8 questions · 6 iconic outcomes. Find out if you're Tony, Sherlock, Hermione, Jack, Michael, or Katniss!" />
+  <meta property="og:title" content="Which Icon Are You?" />
+  <meta property="og:description" content="Take the pixel personality quiz — 8 questions, 6 legendary outcomes!" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="float-deco" aria-hidden="true">
+    <img class="deco-heart" src="images/deco/heart.svg" alt="" />
+    <img class="deco-star" src="images/deco/star.svg" alt="" />
+    <img class="deco-heart" src="images/deco/heart.svg" alt="" />
+    <img class="deco-star" src="images/deco/star.svg" alt="" />
+  </div>
+
+  <main class="app">
+    <!-- Welcome -->
+    <section id="screen-welcome" class="screen active">
+      <div class="pixel-frame">
+        <div class="corner tl"></div>
+        <div class="corner tr"></div>
+        <div class="corner bl"></div>
+        <div class="corner br"></div>
+
+        <header class="hero">
+          <p class="tag">IEEE · Icebreaker Quiz</p>
+          <h1>Which Icon<br /><span class="accent">Are You?</span></h1>
+          <p class="subtitle">8 questions · 6 legendary outcomes</p>
+        </header>
+
+        <div class="pixel-divider"></div>
+
+        <p class="intro">
+          Pick the answers that feel most like you. Your most-picked letter wins!
+        </p>
+
+        <button class="btn btn-primary" id="btn-start" type="button">
+          <img src="images/deco/star.svg" alt="" class="btn-icon" />
+          <span>Start Quiz</span>
+        </button>
+
+        <p class="hint">~2 min · no wrong answers</p>
+      </div>
+    </section>
+
+    <!-- Quiz -->
+    <section id="screen-quiz" class="screen">
+      <div class="pixel-frame quiz-frame">
+        <div class="corner tl"></div>
+        <div class="corner tr"></div>
+        <div class="corner bl"></div>
+        <div class="corner br"></div>
+
+        <div class="quiz-header">
+          <span class="q-label" id="q-label">Q1 / 8</span>
+          <div class="progress-wrap">
+            <div class="progress-bar" id="progress-bar"></div>
+          </div>
+        </div>
+
+        <h2 class="question" id="question-text"></h2>
+
+        <div class="options" id="options-list" role="listbox" aria-label="Answer options"></div>
+
+        <div class="quiz-nav">
+          <button class="btn btn-ghost" id="btn-back" type="button" disabled>← Back</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Result -->
+    <section id="screen-result" class="screen">
+      <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+      <div class="pixel-frame result-frame">
+        <div class="corner tl"></div>
+        <div class="corner tr"></div>
+        <div class="corner bl"></div>
+        <div class="corner br"></div>
+
+        <p class="result-tag">★ Your result is… ★</p>
+
+        <div class="result-portrait-wrap">
+          <img id="result-portrait" class="result-portrait" src="" alt="" />
+        </div>
+
+        <h2 class="result-title" id="result-title"></h2>
+        <p class="result-subtitle" id="result-subtitle"></p>
+        <p class="result-body" id="result-body"></p>
+
+        <p class="breakdown-label">Your picks breakdown</p>
+        <div class="score-breakdown" id="score-breakdown"></div>
+
+        <div class="result-actions">
+          <button class="btn btn-primary" id="btn-retry" type="button">Play Again</button>
+          <button class="btn btn-secondary" id="btn-share" type="button">Copy Result</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="images/deco/heart.svg" alt="" class="footer-icon" />
+    <span>Made for the booth · share your result!</span>
+    <img src="images/deco/heart.svg" alt="" class="footer-icon" />
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
